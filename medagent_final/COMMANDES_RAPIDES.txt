@@ -1,0 +1,24 @@
+COMMANDES POUR LANCER LE PROJET
+
+1) Backend FastAPI :
+cd C:\Users\Hp\Downloads\medagent_final\backend
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+uvicorn main:app --reload
+
+Ouvrir : http://127.0.0.1:8000/docs
+
+2) Frontend React :
+cd C:\Users\Hp\Downloads\medagent_final\frontend
+npm install
+npm run dev
+
+Ouvrir : http://localhost:5173
+
+3) MCP serveur optionnel :
+cd C:\Users\Hp\Downloads\medagent_final\mcp_server
+python server.py
+
+Si MCP n'est pas lancé, le backend utilise un fallback local pour que la démo fonctionne quand même.

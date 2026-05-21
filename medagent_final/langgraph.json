@@ -1,0 +1,7 @@
+{
+  "dependencies": ["./backend"],
+  "graphs": {
+    "medagent": "./backend/app/graph.py:medagent_graph"
+  },
+  "env": ".env"
+}
